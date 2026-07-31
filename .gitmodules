@@ -1,3 +1,6 @@
 [submodule "honya-erp-front"]
 	path = honya-erp-front
 	url = https://github.com/Tomoe127/honya-erp-front
+[submodule "honya-erp-back"]
+	path = honya-erp-back
+	url = https://github.com/Tomoe127/honya-erp-back
